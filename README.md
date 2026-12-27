@@ -1,3 +1,10 @@
+<div align="center">
+
+<img src="./assets/github-banner.png" width="100%" alt="Hana Pham - Developer Banner" />
+
+</div>
+
+<br/>
  <div align="center">
 
 # Hi there, I'm Hana Pham! 🌸
@@ -40,24 +47,6 @@ Hello! I'm **Hana**, a third-year Information Technology student from Vietnam, p
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 
-## 🚀 Featured Projects
-
-### 🧠 Brainwave-Controlled 3D Horror Game
-A Unity-based 3D horror game integrating EEG brainwave technology to explore interactive gameplay experiences.
-
-**Technologies:** Unity · C# · EEG · SenzeBand
-
-### 👗 Sōasai – Virtual Clothing
-A real-time virtual clothing experience, combining 3D modeling and interactive technology.
-
-**Technologies:** Blender · 3D Modeling
-
-## 🏆 Achievements & Recognition
-
-- 🥈 **Second Prize** – Japanese Speech Contest.
-- 🇯🇵 **International Exchange Student** – National Institute of Technology, Anan College, Japan.
-- 🌏 **Google Student Ambassador** – Gemini Challenge.
-- 🎤 **Yosakoi Cultural Activities** – Participated in Japanese cultural exchange and performances in Vietnam.
 
 <div align="center">
 
