@@ -23,7 +23,9 @@
 </p>
 
 </div>
+
 ---
+
 ## 👩🏻‍💻 About Me
 
 Hello! I'm **Hana**, a third-year Information Technology student from Vietnam, passionate about software development, creative technology, and building solutions that make a difference.
