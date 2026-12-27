@@ -1,14 +1,27 @@
+
 <div align="center">
-<img src="./assets/github-banner.png" width="100%" alt="Hana Pham - Developer Banner" />
-</div>
-<br/>
- <div align="center">
-# Hi there, I'm Hana Pham! 🌸
-### Aspiring Software Engineer | IT Student | Japan-Oriented Developer
-*Turning ideas into meaningful digital experiences.*
-🇻🇳 Vietnam &nbsp; · &nbsp; 🇯🇵 Japan
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hanapham.id.vn/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/hanphamdn2006-tech)
+
+<img src="./assets/github-banner.png" width="100%" alt="Hana Pham - Dream bigger, Code further" />
+
+<h1>Hi there, I'm Hana Pham! 🌸</h1>
+
+<h3>Aspiring Software Engineer | IT Student | Japan-Oriented Developer</h3>
+
+<p><i>Turning ideas into meaningful digital experiences.</i></p>
+
+<p>
+  🇻🇳 Vietnam &nbsp;·&nbsp; 🇯🇵 Japan
+</p>
+
+<p>
+  <a href="https://hanapham.id.vn/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-2563EB?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/hanphamdn2006-tech">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 </div>
 ---
 ## 👩🏻‍💻 About Me
